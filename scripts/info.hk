@@ -1,5 +1,18 @@
-// curl
+[metadata]
+-> name    => hackerdeck
+-> version => 1.0.0
+-> authors => HackerOS Team
+-> license => see upstream
+-> tags    => "hackeros"
 
-^> curl -L https://github.com/HackerOS-Linux-System/HackerDeck/releases/download/v0.3/hackerdeck -o /usr/bin/hackerdeck
-^> chmod +x /usr/bin/hackerdeck
-^> curl -L https://raw.githubusercontent.com/HackerOS-Linux-System/HackerDeck/main/HackerDeck.desktop -o /usr/share/applications/HackerDeck.desktop
+[description]
+-> summary => HackerDeck
+
+[specs]
+-> arch => any
+
+[sandbox]
+-> disabled => true
+
+[recipe]
+-> unavailable => "https://github.com/HackerOS-Linux-System/HackerDeck/releases/download/v0.3/packed.tar.gz"
