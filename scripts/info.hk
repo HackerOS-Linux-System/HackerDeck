@@ -1,18 +1,20 @@
 [metadata]
 -> name    => hackerdeck
--> version => 1.0.0
+-> version => 0.3.0
 -> authors => HackerOS Team
--> license => see upstream
--> tags    => "hackeros"
+-> license => MIT
+-> tags    => "android, waydroid, hackeros"
+-> bins.hackerdeck => "app/hackerdeck"
 
 [description]
--> summary => HackerDeck
+-> summary => HackerDeck — nakładka na Waydroid
+-> long    => Nakładka na Waydroid do uruchamiania aplikacji Androida (odpowiednik BlueStacks).
 
 [specs]
--> arch => any
+-> arch => x86_64
 
 [sandbox]
 -> disabled => true
 
 [recipe]
--> unavailable => "https://github.com/HackerOS-Linux-System/HackerDeck/releases/download/v0.3/packed.tar.gz"
+-> unpack.a => "https://github.com/HackerOS-Linux-System/HackerDeck/releases/download/v0.3/packed.tar.gz 75c09d78dba34c157c0bd789902138938a435d8703b6518d6695c0532f3e7a41 app"
